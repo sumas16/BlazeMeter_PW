@@ -1,0 +1,75 @@
+{
+  "cookies": [
+    {
+      "name": "dps_site_id",
+      "value": "ap-south-1",
+      "domain": "kirana-wala.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_tccl_visitor",
+      "value": "0e17573f-7b92-4114-818a-e21c394c9834",
+      "domain": ".kirana-wala.com",
+      "path": "/",
+      "expires": 1786530723,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_tccl_visit",
+      "value": "0e17573f-7b92-4114-818a-e21c394c9834",
+      "domain": ".kirana-wala.com",
+      "path": "/",
+      "expires": 1754996523,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "auth_c2",
+      "value": "eyJhbGciOiAiUlMyNTYiLCAia2lkIjogImxQdF9hdTM1eHcifQ.eyJhdXRoIjogImJhc2ljIiwgImZ0YyI6IDEsICJpYXQiOiAxNzU0OTk0NzIwLCAianRpIjogInRzQWE2UEN5VGRycFQzczJXdTgyWkEiLCAidHlwIjogImMyIiwgInZhdCI6IDE3NTQ5OTQ3MjAsICJmYWN0b3JzIjogeyJrX3B3IjogMTc1NDk5NDcyMH0sICJpZGVudGl0eSI6ICI1OWI5OTE5OC03NzQ1LTExZjAtOTYyMC02NjEzZjFiYTcxODIiLCAidGVuYW50IjogIjk4NmNlYzAyLTdjNzYtMTFlZi1hMTlmLWY2MmQyNTJjZmYzZiIsICJjb250YWN0X2lkIjogIjAxOTg5Y2Y1LTMzN2ItNzdkMi05NTVkLWQ5NjNmMjg0Yzk1NSIsICJoYmkiOiAxNzU0OTk0NzIwfQ.aFvw59ibaz4JmtR_q_0IrikjPoxpzZnHEGMnXtXAJR8ydy8JPSDan_QhBxojwrYdQWgvZvC3WfZvyq37dlppAL6LY3D8G7jjClYR6-oAI9-ffzVV1aCJaa3i_KNh6g4i7IkaO1r8aM-2Tpk-uVQn8qmyPMd6Mdjcm6bm0E5zopzCC7MnBICbYYV0tkLLef4CtGdDVpRwZIYr93dgwV2A1w1gwD2ex2BXV9JRVvhg1565pSzVwLBJefzVMQU2VQv6L234mCiO93xwHK3ULB8iYsARcfX3QoVRUqMadwUAIq2aHfF1Dj1a-c9BtCBn8B-olNKGNc9EDml6Qb3oK7hoQw",
+      "domain": "kirana-wala.com",
+      "path": "/",
+      "expires": 1756204320.42385,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "info_c2",
+      "value": "%7B%22typ%22%3A%22c2%22%2C%22iat%22%3A1754994720393%2C%22contactId%22%3A%2201989cf5-337b-77d2-955d-d963f284c955%22%2C%22contactEmail%22%3A%22akshayathetrainer%40gmail.com%22%2C%22nameFirst%22%3A%22Aksh%22%2C%22nameLast%22%3A%22aya%22%7D",
+      "domain": "kirana-wala.com",
+      "path": "/",
+      "expires": 1756204320.423966,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "auth_c2",
+      "value": "BAh7CToKZW1haWxJIiBha3NoYXlhdGhldHJhaW5lckBnbWFpbC5jb20GOgZFVDoPY29udGFjdF9pZEkiKTAxOTg5Y2Y1LTMzN2ItNzdkMi05NTVkLWQ5NjNmMjg0Yzk1NQY7BlQ6CnJvbGVzWwdJIgtNRU1CRVIGOwZUSSIPU1VCU0NSSUJFUgY7BlQ6CnRva2VuSSICNANleUpoYkdjaU9pQWlVbE15TlRZaUxDQWlhMmxrSWpvZ0lteFFkRjloZFRNMWVIY2lmUS5leUpoZFhSb0lqb2dJbUpoYzJsaklpd2dJbVowWXlJNklERXNJQ0pwWVhRaU9pQXhOelUwT1RrME56SXdMQ0FpYW5ScElqb2dJblJ6UVdFMlVFTjVWR1J5Y0ZRemN6SlhkVGd5V2tFaUxDQWlkSGx3SWpvZ0ltTXlJaXdnSW5aaGRDSTZJREUzTlRRNU9UUTNNakFzSUNKbVlXTjBiM0p6SWpvZ2V5SnJYM0IzSWpvZ01UYzFORGs1TkRjeU1IMHNJQ0pwWkdWdWRHbDBlU0k2SUNJMU9XSTVPVEU1T0MwM056UTFMVEV4WmpBdE9UWXlNQzAyTmpFelpqRmlZVGN4T0RJaUxDQWlkR1Z1WVc1MElqb2dJams0Tm1ObFl6QXlMVGRqTnpZdE1URmxaaTFoTVRsbUxXWTJNbVF5TlRKalptWXpaaUlzSUNKamIyNTBZV04wWDJsa0lqb2dJakF4T1RnNVkyWTFMVE16TjJJdE56ZGtNaTA1TlRWa0xXUTVOak5tTWpnMFl6azFOU0lzSUNKb1lta2lPaUF4TnpVME9UazBOekl3ZlEuYUZ2dzU5aWJhejRKbXRSX3FfMElyaWtqUG94cHpabkhFR01uWHRYQUpSOHlkeThKUFNEYW5fUWhCeG9qd3JZZFFXZ3ZadkMzV2ZadnlxMzdkbHBwQUw2TFkzRDhHN2pqQ2xZUjYtb0FJOS1mZnpWVjFhQ0phYTNpX0tOaDZnNGk3SWthTzFyOGFNLTJUcGstdVZRbjhxbXlQTWQ2TWRqY202Ym0wRTV6b3B6Q0M3TW5CSUNiWVlWMHRrTExlZjRDdEdkRFZwUndaSVlyOTNkZ3dWMkExdzFnd0QyZXgyQlhWOUpSVnZoZzE1NjVwU3pWd0xCSmVmelZNUVUyVlF2NkwyMzRtQ2lPOTN4d0hLM1VMQjhpWXNBUmNmWDNRb1ZSVXFNYWR3VUFJcTJhSGZGMURqMWEtYzlCdENCbjhCLW9sTktHTmM5RURtbDZRYjNvSzdob1F3BjsGVA%3D%3D--f04c177b9b1ad3c23112a5a7355c8f96c64be262",
+      "domain": "ddbf4fe0-3ccd-46fe-a035-8136fccd0b11.mysimplestore.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_scc_session",
+      "value": "pc=3&C_TOUCH=2025-08-12T10:32:03.275Z",
+      "domain": ".kirana-wala.com",
+      "path": "/",
+      "expires": 1754995923,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": []
+}
